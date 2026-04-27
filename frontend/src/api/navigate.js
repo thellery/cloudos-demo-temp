@@ -1,0 +1,14 @@
+let navigateFn = null;
+
+export const setNavigate = ( fn ) =>
+{
+	navigateFn = fn;
+};
+
+export const navigate = ( path ) =>
+{
+	if ( navigateFn )
+	{
+		navigateFn( path );
+	}
+};
